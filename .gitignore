@@ -1,0 +1,12 @@
+.venv
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+input/
+meitu_transformer_bf16/
+offload_cache/
+outputs/
+
+qwen_image_edit_meitu_fp8_e4m3fn.safetensors
